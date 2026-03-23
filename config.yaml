@@ -1,0 +1,9 @@
+dataset: tiny
+dim: 100
+window: 5
+neg: 5
+epochs: 20
+lr: 0.025
+min_count: 1
+subsample: 0.001
+seed: 42

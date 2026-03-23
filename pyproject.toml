@@ -1,0 +1,17 @@
+[project]
+name = "word2vec-numpy"
+version = "0.1.0"
+description = "Word2Vec (Skip-Gram with Negative Sampling) in pure NumPy"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "matplotlib",
+    "pyyaml",
+]
+
+[project.optional-dependencies]
+plot = [
+    "matplotlib",
+    "scikit-learn",
+]

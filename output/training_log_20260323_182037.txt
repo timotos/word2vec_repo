@@ -1,0 +1,49 @@
+2026-03-23 18:20:37 - INFO - =======================================================
+2026-03-23 18:20:37 - INFO -   Word2Vec  |  Skip-Gram  |  Negative Sampling
+2026-03-23 18:20:37 - INFO - =======================================================
+2026-03-23 18:20:37 - INFO - 
+[1/5] Loading corpus...
+2026-03-23 18:20:37 - INFO -       Tokens (raw): 8,800
+2026-03-23 18:20:37 - INFO - 
+[2/5] Building vocabulary...
+2026-03-23 18:20:37 - INFO -       Vocabulary size: 14
+2026-03-23 18:20:37 - INFO - 
+[3/5] Subsampling & encoding...
+2026-03-23 18:20:37 - INFO -       Tokens after subsampling: 962
+2026-03-23 18:20:37 - INFO - 
+[4/5] Generating training pairs...
+2026-03-23 18:20:37 - INFO -       Pairs: 5,700  (0.0s)
+2026-03-23 18:20:37 - INFO - 
+[5/5] Training (D=100, K=5, epochs=20, lr=0.025)...
+
+2026-03-23 18:20:38 - INFO - Epoch 1/20  avg loss: 2.9911
+2026-03-23 18:20:38 - INFO - Epoch 2/20  avg loss: 2.7027
+2026-03-23 18:20:38 - INFO - Epoch 3/20  avg loss: 2.6999
+2026-03-23 18:20:39 - INFO - Epoch 4/20  avg loss: 2.7014
+2026-03-23 18:20:39 - INFO - Epoch 5/20  avg loss: 2.7001
+2026-03-23 18:20:39 - INFO - Epoch 6/20  avg loss: 2.7001
+2026-03-23 18:20:39 - INFO - Epoch 7/20  avg loss: 2.6966
+2026-03-23 18:20:40 - INFO - Epoch 8/20  avg loss: 2.6967
+2026-03-23 18:20:40 - INFO - Epoch 9/20  avg loss: 2.6958
+2026-03-23 18:20:40 - INFO - Epoch 10/20  avg loss: 2.6927
+2026-03-23 18:20:41 - INFO - Epoch 11/20  avg loss: 2.6921
+2026-03-23 18:20:41 - INFO - Epoch 12/20  avg loss: 2.6884
+2026-03-23 18:20:41 - INFO - Epoch 13/20  avg loss: 2.6899
+2026-03-23 18:20:42 - INFO - Epoch 14/20  avg loss: 2.6906
+2026-03-23 18:20:42 - INFO - Epoch 15/20  avg loss: 2.6880
+2026-03-23 18:20:42 - INFO - Epoch 16/20  avg loss: 2.6880
+2026-03-23 18:20:42 - INFO - Epoch 17/20  avg loss: 2.6885
+2026-03-23 18:20:43 - INFO -   [ 87.7%] avg loss: 2.7111  lr: 0.003070
+2026-03-23 18:20:43 - INFO - Epoch 18/20  avg loss: 2.6878
+2026-03-23 18:20:43 - INFO - Epoch 19/20  avg loss: 2.6873
+2026-03-23 18:20:43 - INFO - Epoch 20/20  avg loss: 2.6870
+2026-03-23 18:20:43 - INFO - 
+Training done in 0.1 min
+2026-03-23 18:20:43 - INFO - Model saved -> output/model.pkl
+2026-03-23 18:20:43 - INFO - 
+Nearest neighbours:
+2026-03-23 18:20:43 - INFO -   king        : boy, woman, prince, girl, a
+2026-03-23 18:20:43 - INFO -   woman       : man, a, king, princess, boy
+2026-03-23 18:20:43 - INFO - 
+Analogy: king - man + woman
+2026-03-23 18:20:43 - INFO -   -> boy, prince, strong, girl, princess
